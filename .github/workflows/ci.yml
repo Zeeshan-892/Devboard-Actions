@@ -9,16 +9,16 @@ jobs:
   code:
     runs-on: ubuntu-latest
     steps: 
-      -  name: cheout code
-         uses: actions/checkout@v4
+      - name: cheout code
+        uses: actions/checkout@v4
 
       - name: docker login
         uses: docker/login-action@v4
         with:
           username: ${{vars.DOCKERHUB_USERNAME}}
           password: ${{secrets.DOCKERHUB_TOKEN}}
-     
-      -  name: docker build push
+          
+      - name: docker build push
         uses: docker/build-push-action@v7
         with:
           push: true
