@@ -21,5 +21,6 @@ jobs:
       - name: docker build push
         uses: docker/build-push-action@v7
         with:
+          context: .
           push: true
-          tags: zeeshan892/webapp
+          tags: zeeshan892/devboard-actions:latest
